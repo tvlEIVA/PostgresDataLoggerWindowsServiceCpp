@@ -30,7 +30,7 @@ bool DataAccess::DBSaveRoll(long time, float roll, long nBlockId, short seq)
 	return m_dataWriter->DBSaveRoll(time, roll, nBlockId, seq);
 }
 
-RollDataModel DataAccess::GetFirstRollAsync(long nBlockId)
+RollDataModel DataAccess::GetFirstRoll(long nBlockId)
 {
-	return m_dataReader->GetFirstRollAsync(nBlockId);
+	return m_dataReader->GetFirstRoll(nBlockId);
 }

@@ -10,6 +10,6 @@ public:
 	PostgresDataReaderImpl(std::string connectionString);
 	virtual ~PostgresDataReaderImpl();
 
-	RollDataModel GetFirstRollAsync(long nBlockId);
+	RollDataModel GetFirstRoll(long nBlockId);
 };
 

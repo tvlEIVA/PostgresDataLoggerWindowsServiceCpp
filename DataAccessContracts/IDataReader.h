@@ -5,5 +5,5 @@ class IDataReader {
 public:
 	virtual ~IDataReader() = default;
 
-	virtual RollDataModel GetFirstRollAsync(long nBlockId) = 0;
+	virtual RollDataModel GetFirstRoll(long nBlockId) = 0;
 };

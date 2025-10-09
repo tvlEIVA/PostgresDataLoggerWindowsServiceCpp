@@ -18,6 +18,6 @@ public:
 	bool DBSaveRoll(long time, float roll, long nBlockId = -1, short seq = 0);	
 
 	// Reader
-	RollDataModel GetFirstRollAsync(long nBlockId);
+	RollDataModel GetFirstRoll(long nBlockId);
 };
 
