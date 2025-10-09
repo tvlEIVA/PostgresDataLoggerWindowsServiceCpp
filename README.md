@@ -14,11 +14,11 @@ A small Visual Studio 2022 C++14 project demonstrating a façade (`DataAccess`) 
 Most other methods in `IDataWriter` are present as stubs for future expansion.
 
 ## Project Structure
-PostgresDataLoggerWindowsServiceCpp/ main.cpp                          Demo usage 
-PostgresAccess/ DataAccess.h/.cpp                 Facade 
-PostgresDataWriterImpl.h/.cpp     Writer implementation (partial) 
-PostgresDataReaderImpl.h/.cpp     Reader implementation 
-DataAccessContracts/ IDataWriter.h / IDataReader.h     Interfaces (Other referenced model headers assumed)
+- Demo usage: PostgresDataLoggerWindowsServiceCpp/ main.cpp
+- Facade: PostgresAccess/ DataAccess.h/.cpp
+- Writer implementation (partial): PostgresDataWriterImpl.h/.cpp
+- Reader implementation: PostgresDataReaderImpl.h/.cpp
+- Interfaces (Other referenced model headers assumed): DataAccessContracts/ IDataWriter.h / IDataReader.h     
 
 ## Build (Visual Studio 2022)
 1. Install PostgreSQL (ensure `libpq` headers & libs are available).
